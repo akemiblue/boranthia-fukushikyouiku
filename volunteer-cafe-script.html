@@ -1,0 +1,282 @@
+<title>ボランティア楽校 進行読み上げ原稿</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+
+<style>
+/* ============================================================
+   大郷町社会福祉協議会　ボランティアセンター事業
+   第1回 ボランティア楽校＆カフェ　進行読み上げ原稿
+   2026年12月15日（火）粕川地区防災コミュニティセンター
+   ============================================================ */
+:root{
+  --paper:#F5F7F1; --card:#FFFFFF; --card-2:#FBFCF8;
+  --ink:#1C2621; --ink-2:#55635B; --ink-3:#8A978F;
+  --line:#D2DBCD; --line-2:#E8EDE5;
+  --green:#2E7D5B; --green-bg:#E6F1EA;
+  --cafe:#8A5A2B; --cafe-bg:#F2E9DF;
+  --gold:#8A6D0B; --gold-bg:#F7EFD7;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#141A16; --card:#1C231E; --card-2:#212A24;
+  --ink:#EDF3ED; --ink-2:#AEBCB3; --ink-3:#7D8C83;
+  --line:#3A463F; --line-2:#2A342E;
+  --green:#77C9A0; --green-bg:#1E3229;
+  --cafe:#D8A874; --cafe-bg:#33251A;
+  --gold:#E0B84F; --gold-bg:#332A15;
+}}
+:root[data-theme="dark"]{
+  --paper:#141A16; --card:#1C231E; --card-2:#212A24;
+  --ink:#EDF3ED; --ink-2:#AEBCB3; --ink-3:#7D8C83;
+  --line:#3A463F; --line-2:#2A342E;
+  --green:#77C9A0; --green-bg:#1E3229;
+  --cafe:#D8A874; --cafe-bg:#33251A;
+  --gold:#E0B84F; --gold-bg:#332A15;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--paper); color:var(--ink); margin:0;
+  font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  font-size:16px; line-height:1.9; -webkit-font-smoothing:antialiased;
+}
+.sheet{max-width:860px;margin:0 auto;padding:40px 22px 90px}
+p{margin:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+.crest{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.14em;
+  font-weight:700;color:var(--cafe);border:1.5px solid var(--cafe);padding:5px 13px;border-radius:2px}
+h1{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;font-weight:900;
+  font-size:clamp(26px,4.6vw,38px);margin:12px 0 0;line-height:1.35}
+.sub{font-size:15px;color:var(--ink-2);margin-top:10px}
+
+/* 使い方 */
+.howto{margin-top:22px;border:2px solid var(--ink);background:var(--card);padding:18px 20px}
+.howto h2{font-family:"Zen Maru Gothic",sans-serif;font-size:15px;font-weight:900;margin:0 0 10px}
+.howto ul{margin:0;padding-left:1.2em;font-size:14.5px;line-height:1.95;color:var(--ink-2)}
+.howto .say{background:var(--card-2);border-left:4px solid var(--green);padding:2px 8px;font-weight:700;color:var(--ink)}
+.howto .cue-mark{color:var(--cafe);font-weight:700;font-size:12.5px}
+
+/* 時間のまとまり */
+.block{margin-top:34px;break-inside:avoid}
+.block-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  border-bottom:2px solid var(--ink);padding-bottom:7px}
+.clock{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(22px,3.6vw,30px);
+  color:var(--cafe);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.block-head h2{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;
+  font-size:clamp(17px,2.6vw,21px);margin:0;flex:1;min-width:0}
+.who{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--ink-3);white-space:nowrap}
+
+/* 読むところ */
+.say{background:var(--card);border-left:5px solid var(--green);
+  padding:15px 18px;margin-top:12px;font-size:clamp(17px,2.3vw,19px);line-height:2.05;
+  font-weight:500;letter-spacing:.01em}
+.say + .say{margin-top:9px}
+.say em{font-style:normal;background:linear-gradient(transparent 62%, var(--green-bg) 62%);padding:0 .08em;font-weight:700}
+
+/* ト書き */
+.cue{display:flex;gap:10px;margin-top:11px;font-size:14px;color:var(--ink-2);line-height:1.85}
+.cue::before{content:"〔動き〕";flex:none;font-weight:700;color:var(--cafe);font-size:12.5px;padding-top:2px}
+.cue + .say{margin-top:11px}
+
+/* 記入欄 */
+.fill{display:inline-block;min-width:7em;border-bottom:1.5px solid var(--ink-3);
+  background:var(--gold-bg);padding:0 .4em}
+
+/* 困ったとき */
+.help{margin-top:40px;border:2px dashed var(--gold);background:var(--gold-bg);padding:20px 22px;break-inside:avoid}
+.help h2{font-family:"Zen Maru Gothic",sans-serif;font-size:17px;font-weight:900;margin:0 0 12px}
+.help dl{margin:0;display:grid;grid-template-columns:13em 1fr;gap:10px 16px;font-size:14.5px}
+.help dt{font-weight:700}
+.help dd{margin:0;color:var(--ink-2);line-height:1.9}
+@media (max-width:620px){.help dl{grid-template-columns:1fr;gap:2px 0}.help dd{margin-bottom:10px}}
+
+.footnote{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);
+  font-size:12.5px;color:var(--ink-3);line-height:1.9}
+
+@media print{
+  @page{size:A4 portrait;margin:15mm 14mm}
+  :root{--paper:#fff;--card:#fff;--card-2:#fff;--ink:#000;--ink-2:#333;--ink-3:#666;
+        --line:#999;--line-2:#ccc;--green:#000;--cafe:#444;--gold:#666;--gold-bg:#fff;--green-bg:#eee}
+  body{font-size:11pt;line-height:1.85}
+  .sheet{max-width:none;padding:0}
+  h1{font-size:19pt}
+  .clock{font-size:17pt}
+  .block-head h2{font-size:13.5pt}
+  .say{font-size:13pt;line-height:1.95;border-left:4px solid #000;padding:10px 13px}
+  .cue{font-size:10.5pt}
+  .block{margin-top:20px}
+  .fill{background:none}
+  .howto,.help{break-inside:avoid}
+  .pb{break-before:page;page-break-before:always}
+}
+</style>
+
+<div class="sheet">
+
+<header>
+  <span class="crest">大郷町社会福祉協議会　ボランティアセンター事業</span>
+  <h1>第1回 ボランティア楽校＆カフェ<br>進行読み上げ原稿</h1>
+  <p class="sub">2026年12月15日（火）　粕川地区防災コミュニティセンター　／　司会　<span class="fill">　　　　　　　</span></p>
+</header>
+
+<div class="howto">
+  <h2>この原稿の見かた</h2>
+  <ul>
+    <li><span class="say">緑の線がついた大きな文字</span>　…　そのまま読むところです。言いやすいように変えていただいて構いません。</li>
+    <li><span class="cue-mark">〔動き〕</span>と書いてあるところ　…　読みません。何をするかの覚え書きです。</li>
+    <li><span class="fill">　色のついた空欄　</span>　…　当日までにお名前や場所を書き込んでください。</li>
+    <li>時間はめやすです。<strong>遅れても、11時30分の登録のご案内と、11時45分の閉会だけは必ず入れてください。</strong></li>
+  </ul>
+</div>
+
+<!-- ======================= 受付 ======================= -->
+<section class="block">
+  <div class="block-head"><span class="clock">9:00</span><h2>開場・受付</h2><span class="who">受付係</span></div>
+  <div class="cue">来られた方お一人ずつに、顔を見て声をかけます。早く来られた方ほど、手持ちぶさたになりがちです。</div>
+  <p class="say">おはようございます。ようこそお越しくださいました。<br>
+  こちらの名札に、<em>ふだん呼ばれているお名前</em>を、大きく書いていただけますか。</p>
+  <p class="say">お車は、建物の前の駐車場にお停めいただけます。<br>
+  お手洗いは<span class="fill">　　　　　　</span>です。</p>
+  <p class="say">記録のために、会場の写真を撮らせていただきます。<br>
+  写りたくない方は、遠慮なくお申し出ください。</p>
+  <div class="cue">お茶を出して、席にご案内します。「どちらからお越しですか」のひとことで、場があたたまります。</div>
+</section>
+
+<!-- ======================= 開会 ======================= -->
+<section class="block">
+  <div class="block-head"><span class="clock">9:30</span><h2>開会・あいさつ</h2><span class="who">司会</span></div>
+  <p class="say">みなさん、おはようございます。<br>
+  本日はお忙しいなか、<em>第1回 ボランティア楽校＆カフェ</em>にお越しいただき、ありがとうございます。</p>
+  <p class="say">司会を務めます、大郷町社会福祉協議会の<span class="fill">　　　　　　</span>と申します。<br>
+  どうぞよろしくお願いいたします。</p>
+  <p class="say">きょうは「大郷町の防災とボランティア活動を、<em>知る・体験する・つながる</em>」と題しまして、<br>
+  お昼前まで、みなさんとご一緒させていただきます。</p>
+  <p class="say">はじめに、ボランティアとはどういうものか、お話をさせていただきます。<br>
+  そのあと10時半から、災害ボランティアセンターの体験。避難所で使う段ボールベッドの組み立ても、ご覧いただきます。<br>
+  11時からは3つのブースを自由に回っていただいて、<em>11時45分</em>に終わる予定です。</p>
+  <p class="say">いくつかお願いがございます。<br>
+  お手洗いは<span class="fill">　　　　　　</span>、非常口は<span class="fill">　　　　　　</span>です。<br>
+  途中でお立ちいただいて構いませんし、ご用のある方は、いつお帰りになっても大丈夫です。</p>
+  <p class="say">それでは、さっそく始めてまいります。</p>
+</section>
+
+<!-- ======================= 講話 ======================= -->
+<section class="block">
+  <div class="block-head"><span class="clock">9:35</span><h2>講話「ボランティアとは」</h2><span class="who">司会 → 講師</span></div>
+  <p class="say">はじめに、「ボランティアとは」と題してお話しします。<br>
+  お話しするのは、<span class="fill">　　　　　　　　　</span>です。<br>
+  それでは、よろしくお願いいたします。</p>
+  <div class="cue">講話は9時35分から10時30分までの55分です。長丁場なので、職員は参加者の様子を見て、しんどそうな方がいないか気をつけてください。</div>
+</section>
+
+<!-- ======================= 災ボラ体験 ======================= -->
+<section class="block pb">
+  <div class="block-head"><span class="clock">10:30</span><h2>災害ボランティアセンターの体験</h2><span class="who">司会</span></div>
+  <p class="say"><span class="fill">　　　　　　</span>さん、ありがとうございました。</p>
+  <div class="cue">ここで2〜3分、立ち上がって体をほぐす時間を取ります。座りっぱなしが1時間近く続いたあとです。</div>
+  <p class="say">それでは、少し体を動かしましょう。お立ちいただいて、肩を回してみてください。</p>
+  <p class="say">ここからは、実際にやってみていただきます。<em>災害ボランティアセンターの体験</em>です。</p>
+  <p class="say">大郷町で大きな災害が起きたとき、この災害ボランティアセンターを立ち上げるのは、<br>
+  <em>私たち社会福祉協議会</em>です。<br>
+  駆けつけてくださったボランティアさんと、困っている町の方を、つなぐ場所です。</p>
+  <p class="say">きょうは、その流れを4つに分けて、みなさんにやっていただきます。<br>
+  <em>受付、ニーズの受付、マッチング、送り出し</em>、の4つです。</p>
+  <p class="say">本日は、大郷町の防災士のみなさんにも応援に来ていただいています。<br>
+  それぞれの場面で助けていただきますので、分からないことは遠慮なくお尋ねください。</p>
+  <div class="cue">役割を割り振って、体験を始めます。参加者が多いときは、見学の方にも「どちらの立場で見るか」を伝えると、ただ見ているだけになりません。</div>
+</section>
+
+<!-- ======================= 段ボールベッド ======================= -->
+<section class="block">
+  <div class="block-head"><span class="clock">10:50</span><h2>段ボールベッドの組み立て</h2><span class="who">司会</span></div>
+  <p class="say">災害ボランティアセンターの体験は、ここまでです。おつかれさまでした。</p>
+  <p class="say">続いて、避難所で使われる<em>段ボールベッド</em>を、組み立ててみます。<br>
+  どなたか、組み立ててくださる方はいらっしゃいますか。</p>
+  <div class="cue">手が挙がらないことを見こんで、<strong>あらかじめ職員か防災士を1人決めておいてください。</strong>10秒待って出なければ、その方が手を挙げます。</div>
+  <p class="say">ありがとうございます。<span class="fill">　　　　　　</span>さん、よろしくお願いいたします。<br>
+  みなさんは、どうぞ近くでご覧ください。写真を撮っていただいても構いません。</p>
+  <div class="cue">組み立てのあいだ、間がもたなくなったら、次のような話をします。</div>
+  <p class="say">この段ボールベッド、床に直接寝るのと比べて、ほこりを吸い込みにくいと言われています。<br>
+  底冷えもしにくく、高さがあるので、立ち上がるのも楽です。<br>
+  避難所では、こうしたものが、体の負担を大きく減らしてくれます。</p>
+  <p class="say">できあがりました。<span class="fill">　　　　　　</span>さん、ありがとうございました。<br>
+  よろしければ、座ってみてください。<em>思ったよりしっかりしている</em>と思います。</p>
+</section>
+
+<!-- ======================= ブース ======================= -->
+<section class="block pb">
+  <div class="block-head"><span class="clock">11:00</span><h2>ブース見学・交流のご案内</h2><span class="who">司会</span></div>
+  <p class="say">ここからは、3つのブースを自由にご覧いただく時間です。</p>
+  <p class="say">ひとつめは、<em>盆栽ボランティア</em>のブース。<br>
+  高橋 文之さんにお越しいただいています。<br>
+  ご希望の方は、実際に鉢づくりを体験していただけます。</p>
+  <p class="say">ふたつめは、<em>配食ボランティア</em>のブース。<br>
+  町内でお弁当を届けている活動を、ご紹介しています。</p>
+  <p class="say">みっつめは、<em>カフェスペース</em>。<br>
+  段ボールトイレや、最新の防災グッズ、防災バッグの中身を並べています。<br>
+  お茶とお菓子をご用意していますので、飲みながらご覧ください。</p>
+  <p class="say">どのブースからでも、何度回っていただいても結構です。<br>
+  11時45分まで、ご自由にお過ごしください。</p>
+  <div class="cue">職員は進行せず、様子を見て記録します。はじめて来られた方には、かならず誰かがつきます。</div>
+</section>
+
+<!-- ======================= 登録のご案内 ======================= -->
+<section class="block">
+  <div class="block-head"><span class="clock">11:30</span><h2>ボランティア登録のご案内</h2><span class="who">司会</span></div>
+  <div class="cue">この時間がいちばん大事です。遅れていても、かならず入れてください。全体に聞こえる声で、30秒ほどで話します。</div>
+  <p class="say">みなさま、少しだけお時間をいただきます。</p>
+  <p class="say">きょう見ていただいた活動に、<em>「やってみようかな」</em>と思われた方がいらっしゃいましたら、<br>
+  配食ボランティアのブースに、登録用紙をご用意しています。</p>
+  <p class="say">その場で決めていただかなくて構いません。<br>
+  お名前と連絡先だけ書いていただければ、こちらからご連絡を差し上げます。</p>
+  <p class="say">ほかの活動を見学してみたいという方も、受付でお申し込みいただけます。<br>
+  どうぞお気軽にお声がけください。</p>
+</section>
+
+<!-- ======================= 閉会 ======================= -->
+<section class="block">
+  <div class="block-head"><span class="clock">11:45</span><h2>閉会・お見送り</h2><span class="who">司会</span></div>
+  <p class="say">みなさま、本日はありがとうございました。</p>
+  <p class="say">きょう、はじめてお会いした方どうしも、いらっしゃると思います。<br>
+  この先、町のどこかでお顔を見かけたら、ぜひ声をかけ合ってください。</p>
+  <p class="say"><em>災害のときに助け合えるのは、ふだんから顔を知っている人どうしです。</em><br>
+  きょうが、そのきっかけになりましたら、うれしく思います。</p>
+  <p class="say">お帰りの際、出口で記念品をお渡しします。<br>
+  次回のご案内も入れてありますので、ご覧ください。</p>
+  <p class="say">お気をつけてお帰りください。本日は、ありがとうございました。</p>
+  <div class="cue">出口で一人ずつお見送りします。記念品を渡しながら、ひとこと声をかけると、次につながります。</div>
+  <div class="cue">閉会後も、12時までカフェスペースは残しておきます。話し込んでいる方を、急かさないでください。</div>
+</section>
+
+<!-- ======================= 困ったとき ======================= -->
+<section class="help">
+  <h2>うまくいかないときの一言</h2>
+  <dl>
+    <dt>時間が押している</dt>
+    <dd>ブースの時間を削ってください。11時30分の登録のご案内と、11時45分の閉会は削りません。<br>
+    「お時間の都合で、ブースを短くさせていただきます。見足りない方は、閉会のあともご覧いただけます」</dd>
+
+    <dt>参加者が少ない</dt>
+    <dd>席を前に寄せて、ひとつの輪にします。「せっかくですので、近くにお寄りください。顔が見えるほうが、話しやすいので」</dd>
+
+    <dt>質問が出ない</dt>
+    <dd>こちらから一人に尋ねます。「<span class="fill">　　　　</span>さん、いかがでしたか。やってみて、いちばん難しかったのはどこでしたか」</dd>
+
+    <dt>段ボールベッドの<br>希望者が出ない</dt>
+    <dd><strong>先に職員か防災士を1人決めておきます。</strong>10秒待って手が挙がらなければ、その方が「じゃあ、私が」と出ます。</dd>
+
+    <dt>体調の悪い方が出た</dt>
+    <dd>無理に進めず、いったん止めます。救急箱は<span class="fill">　　　　　　</span>。救急車は119番。会場の住所は「大郷町粕川字伝三郎34、粕川地区防災コミュニティセンター」です。</dd>
+
+    <dt>写真を撮られたくない<br>方がいた</dt>
+    <dd>名札に印をつけ、撮影係に伝えます。あとで写真を選ぶときにも確認します。</dd>
+  </dl>
+</section>
+
+<p class="footnote">
+  第1回 ボランティア楽校＆カフェ　進行読み上げ原稿<br>
+  大郷町社会福祉協議会　ボランティアセンター事業<br>
+  ※ 2026年10月20日の打ち合わせで決まった流れに沿っています。A4縦で印刷できます。
+</p>
+
+</div>
